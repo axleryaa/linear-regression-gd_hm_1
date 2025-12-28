@@ -1,0 +1,18 @@
+[project]
+name = "linear-regression-gd-hm-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.0",
+    "pandas>=2.3.3",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.8",
+    "pytest>=9.0.2",
+    "pytest-pythonpath>=0.7.3",
+]
